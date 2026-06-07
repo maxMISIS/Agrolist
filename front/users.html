@@ -1,0 +1,55 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пользователи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="menu">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+    <li><a href="users.html">Пользователи</a></li>
+    <li><a href="admin.html">Админ</a></li>
+    <li><a href="login.html">Войти</a></li>
+</ul>
+
+<p id="currentUser"></p>
+<hr>
+
+<h1>Пользователи</h1>
+
+<h2 class="title">Список пользователей</h2>
+<div id="usersList"></div>
+
+<h2 class="title">Найти пользователя по ID</h2>
+<input id="findUserId" placeholder="ID пользователя">
+<button id="findUserBtn">Найти</button>
+<div id="oneUser"></div>
+
+<h2 class="title">Добавить пользователя</h2>
+<form id="userForm">
+    <p>Имя:</p>
+    <input id="userName">
+
+    <p>Email:</p>
+    <input id="userEmail" type="email">
+
+    <p>Возраст:</p>
+    <input id="userAge">
+
+    <p>Пароль:</p>
+    <input id="userPassword" type="password">
+
+    <br><br>
+    <button type="submit">Добавить</button>
+</form>
+
+<p id="message"></p>
+
+<hr>
+<p>&copy; Курсовая работа</p>
+
+<script src="script.js"></script>
+</body>
+</html>

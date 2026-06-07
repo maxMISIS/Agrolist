@@ -1,0 +1,55 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Админ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="menu">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+    <li><a href="users.html">Пользователи</a></li>
+    <li><a href="admin.html">Админ</a></li>
+    <li><a href="login.html">Войти</a></li>
+</ul>
+
+<p id="currentUser"></p>
+<hr>
+
+<h1>Страница администратора</h1>
+
+<p class="not-admin">Для добавления техники нужно войти как администратор.</p>
+
+<div class="admin-only">
+    <h2 class="title">Добавить машину</h2>
+
+    <form id="machineForm">
+        <p>Название:</p>
+        <input id="machineName">
+
+        <p>Тип:</p>
+        <input id="machineType">
+
+        <p>Статус:</p>
+        <input id="machineStatus">
+
+        <p>Описание:</p>
+        <input id="machineDescription">
+
+        <p>Фото:</p>
+        <input id="machinePhoto" type="file" accept="image/*">
+
+        <br><br>
+        <button type="submit">Добавить машину</button>
+    </form>
+</div>
+
+<p id="message"></p>
+
+<hr>
+<p>&copy; Курсовая работа</p>
+
+<script src="script.js"></script>
+</body>
+</html>
